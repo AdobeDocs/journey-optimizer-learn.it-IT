@@ -44,4 +44,4 @@ ht-degree: 0%
 
 Crea un modello di ottimizzazione IA personalizzato e una formula di classificazione basata su regole, quindi assembla la raccolta di offerte, le regole di idoneità e il metodo di classificazione in una strategia di selezione riutilizzabile.
 
->[!VIDEO](https://video.tv.adobe.com/v/3508717/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3508723/?captions=ita&learn=on&enablevpops)
