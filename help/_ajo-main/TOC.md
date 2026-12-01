@@ -3,9 +3,9 @@ user-guide-title: Tutorial su Journey Optimizer
 user-guide-breadcrumb: Journey Optimizer Learn
 user-guide-description: Questi sono i tutorial su Journey Optimizer.
 auto-video-transcripts: true
-source-git-commit: 71ab3fccd68cf11ccc392533220ce455e302fb66
+source-git-commit: bd7ef4d89a72dcea0cb04a8518bb68bb78980e2c
 workflow-type: tm+mt
-source-wordcount: '1605'
+source-wordcount: '1601'
 ht-degree: 99%
 ---
 
@@ -14,7 +14,6 @@ ht-degree: 99%
 + [Tutorial su Journey Optimizer](/help/_ajo-main/overview.md)
 + Introduzione a Journey Optimizer {#introduction-to-journey-optimizer}
   + [Journey Optimizer - Panoramica](/help/introduction/journey-optimizer-overview.md)
-  + {hide-from-toc}[Introduzione a Journey Optimizer](/help/introduction/introduction.md)
   + [Funzionalità principali](/help/introduction/key-capabilities.md)
   + [Ruoli e interfaccia utente](/help/introduction/roles-and-the-user-interface-feature-video.md)
   + {hide-from-toc}[Architettura](/help/introduction/architecture.md)
@@ -277,7 +276,7 @@ ht-degree: 99%
     + [Creare e pubblicare istanze playbook](https://experienceleague.adobe.com/it/docs/platform-learn/tutorials/use-case-playbooks/create-and-publish-a-playbook-instance){target="_blank"}
 + Esercizi, laboratori e sfide {#exercises-and-challenges}
   + [Configurare una sandbox di formazione](https://experienceleague.adobe.com/it/docs/journey-optimizer-learn/configure-a-training-sandbox/introduction-and-prerequisites)
-  + {hide-from-toc}[Sfidetarget="_blank"](https://experienceleague.adobe.com/it/docs/journey-optimizer-learn/challenges/introduction-and-prerequisites)
+  + {hide-from-toc}[Sfide](https://experienceleague.adobe.com/it/docs/journey-optimizer-learn/challenges/introduction-and-prerequisites){target="_blank"}
   + Summit Labs {#summit-labs}
     + [Creare esperienze personalizzate per dispositivi mobili con Adobe Journey Optimizer (2024)](https://experienceleague.adobe.com/it/docs/journey-optimizer-learn/build-personalized-mobile-moments/lab-overview){target="_blank"}
     + [Ridimensionamento dell’orchestrazione a un coinvolgimento omnicanale in Adobe Journey Optimizer (2025)](https://experienceleague.adobe.com/it/docs/journey-optimizer-learn/scaling-orchestration-to-omnichannel-engagement/introduction){target="_blank"}
