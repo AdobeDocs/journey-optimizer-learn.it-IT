@@ -1,11 +1,11 @@
 ---
 title: Scoprite il percorso dei clienti
-description: Esplora l’esperienza del cliente end-to-end sul sito di dimostrazione SecurFinancial, dal visitatore anonimo all’utente registrato con un’offerta di prodotto personalizzata, attraverso un’applicazione di prestito che attiva un SMS in tempo reale, il tutto orchestrato da Adobe Journey Optimizer.
+description: Esplora il percorso di clienti SecurFinancial, da visitatori anonimi a offerte di prodotti personalizzate e un SMS attivato da una richiesta di prestito.
 feature: Journeys, Decisioning
-role: User
-level: Beginner, Intermediate
-doc-type: Technical Video
-duration: 198
+role: Developer, User
+level: Intermediate
+doc-type: Tutorial
+duration: 199
 last-substantial-update: '2026-05-12T00:00:00.000Z'
 jira: KT-21187
 recommendations: noCatalog, noDisplay
@@ -40,9 +40,9 @@ topic_v2:
     internal-label: Customer experience
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
+source-git-commit: 76e8e9b0f67ec3b03a23434484093d47397e1f72
 workflow-type: tm+mt
-source-wordcount: '92'
+source-wordcount: '73'
 ht-degree: 0%
 ---
 
@@ -50,4 +50,4 @@ ht-degree: 0%
 
 Esplora l’esperienza del cliente end-to-end sul sito di dimostrazione SecurFinancial, dal visitatore anonimo all’utente registrato con un’offerta di prodotto personalizzata, attraverso un’applicazione di prestito che attiva un SMS in tempo reale, orchestrato da Adobe Journey Optimizer.
 
->[!VIDEO](https://video.tv.adobe.com/v/3490194/?captions=ita&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3489999/?learn=on&enablevpops)

@@ -1,8 +1,9 @@
 ---
 user-guide-title: Decisioning basato sull’intelligenza artificiale per esperienze web in Adobe Journey Optimizer
 user-guide-description: In questo laboratorio imparerete a creare un sistema decisionale utilizzando Adobe Journey Optimizer. Puoi configurare una logica che identifichi l’offerta di prodotto più adatta per cliente, considerando il profilo finanziario e le azioni in tempo reale, e quindi distribuirla in modo coerente tramite banner web e SMS.
-role: User
-level: Beginner,Intermediate
+role: Developer, User
+level: Intermediate
+doc-type: Tutorial
 breadcrumb-title: decisioning basato sull’intelligenza artificiale per esperienze web
 breadcrumb-url: /docs/journey-optimizer-learn/summit-labs/ai-powered-decisioning-for-web-experiences/introduction
 auto-video-transcripts: true
@@ -21,16 +22,15 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 690bace76fc718e0892ed4bf54a15b0ff6b4d2ac
+source-git-commit: 76e8e9b0f67ec3b03a23434484093d47397e1f72
 workflow-type: tm+mt
-source-wordcount: '116'
+source-wordcount: '111'
 ht-degree: 0%
 ---
 
 # Decisioning basato sull’intelligenza artificiale per esperienze web {#ai-powered-decisioning-for-web-experiences}
 
 + [Introduzione](/help/summit-lab-2026/introduction.md)
-+ [Configurare l’ambiente lab](/help/summit-lab-2026/set-up-the-lab-environment.md)
 + [Esercizio 1 - Esperienza con il percorso dei clienti](/help/summit-lab-2026/exercise-1-experience-the-customer-journey.md)
 + [Lezione 1 - Come funziona Experience Decisioning](/help/summit-lab-2026/lecture-1-how-experience-decisioning-works.md)
 + [Esercizio 2 - Dal punto di vista tecnico: regole su offerte, raccolte e decisioni](/help/summit-lab-2026/exercise-2-under-the-hood.md)
