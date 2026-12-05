@@ -1,11 +1,11 @@
 ---
-title: Decisioning basato sull’intelligenza artificiale per esperienze web in Adobe Journey Optimizer - Introduzione
-description: Scopri come creare un sistema decisionale utilizzando Adobe Journey Optimizer. Configura una logica che identifichi l’offerta di prodotto più adatta per cliente, considerando il profilo finanziario e le azioni in tempo reale, per poi distribuirla in modo coerente tramite banner web e SMS.
+title: Adobe Journey Optimizer web decisioning - Introduzione
+description: Scopri come creare un flusso di lavoro decisionale in Adobe Journey Optimizer per selezionare offerte di prodotti personalizzate e distribuirle tramite banner web e SMS.
 feature: Decisioning
-role: User
-level: Beginner, Intermediate
+role: Developer, User
+level: Intermediate
 doc-type: Tutorial
-duration: 168
+duration: 169
 last-substantial-update: '2026-05-12T00:00:00.000Z'
 jira: KT-21181
 autotag-review: '2026-05-12T17:43:19.265Z'
@@ -34,9 +34,9 @@ level_v2:
 topic_v2:
   - id: e9001ce2-5245-4a8e-8601-dd958009072f
     internal-label: Web experience
-source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
+source-git-commit: 76e8e9b0f67ec3b03a23434484093d47397e1f72
 workflow-type: tm+mt
-source-wordcount: '135'
+source-wordcount: '161'
 ht-degree: 0%
 ---
 
@@ -48,4 +48,8 @@ Nel corso di cinque esercizi, imparerai a costruire un sistema decisionale per S
 
 >[!VIDEO](https://video.tv.adobe.com/v/3489066/?captions=ita&learn=on&enablevpops)
 
-Visualizza la cartella di lavoro [qui](https://adobelabs.dev/developers/l610/).
+Visualizza la cartella di lavoro del laboratorio Summit [qui](https://adobelabs.dev/events/summit26/developers/l610/).
+
+>[!NOTE]
+>
+>L’ambiente di laboratorio utilizzato in questa esercitazione era disponibile solo durante la sessione live del Summit. Utilizza la cartella di lavoro del laboratorio Summit come riferimento per comprendere il flusso di lavoro. Potresti non essere in grado di riprodurre ogni passaggio nel tuo ambiente.
