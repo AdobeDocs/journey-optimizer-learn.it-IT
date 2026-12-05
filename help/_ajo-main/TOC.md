@@ -3,10 +3,10 @@ user-guide-title: Tutorial su Journey Optimizer
 user-guide-breadcrumb: Journey Optimizer Learn
 user-guide-description: Questi sono i tutorial su Journey Optimizer.
 auto-video-transcripts: true
-source-git-commit: bd7ef4d89a72dcea0cb04a8518bb68bb78980e2c
+source-git-commit: b2e6c25d304a0f2f36e8661134514db8e069af3a
 workflow-type: tm+mt
-source-wordcount: '1601'
-ht-degree: 99%
+source-wordcount: '1651'
+ht-degree: 96%
 ---
 
 # Tutorial su Journey Optimizer {#tutorials}
@@ -188,6 +188,7 @@ ht-degree: 99%
     + Attivare decisioni da trigger esterni e interazioni {#trigger}
       + [Attivare un percorso all’invio del modulo](https://experienceleague.adobe.com/it/docs/journey-optimizer-learn/trigger-journey-on-form-submission/introduction){target="_blank"}
       + [Personalizzare le offerte con dati meteo in tempo reale](https://experienceleague.adobe.com/it/docs/journey-optimizer-learn/personalizing-offers-with-real-time-weather-data/introduction){target="_blank"}
+    + [Decisioning basato sull’intelligenza artificiale per esperienze web in Adobe Journey Optimizer (tutorial)](https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/ai-powered-decisioning-for-web-experiences/introduction){target="_blank"}
   + Gestione delle decisioni {#decision-management}
     + [Introduzione alla gestione delle decisioni](/help/decision-management/introduction-to-decision-management.md)
     + [Dimostrazione delle funzionalità di gestione delle decisioni](/help/decision-management/demo-of-decision-management-capabilities.md)
@@ -276,9 +277,10 @@ ht-degree: 99%
     + [Creare e pubblicare istanze playbook](https://experienceleague.adobe.com/it/docs/platform-learn/tutorials/use-case-playbooks/create-and-publish-a-playbook-instance){target="_blank"}
 + Esercizi, laboratori e sfide {#exercises-and-challenges}
   + [Configurare una sandbox di formazione](https://experienceleague.adobe.com/it/docs/journey-optimizer-learn/configure-a-training-sandbox/introduction-and-prerequisites)
-  + {hide-from-toc}[Sfidetarget="_blank"](https://experienceleague.adobe.com/it/docs/journey-optimizer-learn/challenges/introduction-and-prerequisites)
+  + {hide-from-toc}[Sfide](https://experienceleague.adobe.com/it/docs/journey-optimizer-learn/challenges/introduction-and-prerequisites){target="_blank"}
   + Summit Labs {#summit-labs}
     + [Creare esperienze personalizzate per dispositivi mobili con Adobe Journey Optimizer (2024)](https://experienceleague.adobe.com/it/docs/journey-optimizer-learn/build-personalized-mobile-moments/lab-overview){target="_blank"}
     + [Ridimensionamento dell’orchestrazione a un coinvolgimento omnicanale in Adobe Journey Optimizer (2025)](https://experienceleague.adobe.com/it/docs/journey-optimizer-learn/scaling-orchestration-to-omnichannel-engagement/introduction){target="_blank"}
+    + [Decisioning basato sull’intelligenza artificiale per esperienze web in Adobe Journey Optimizer (2026)](https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/ai-powered-decisioning-for-web-experiences/introduction){target="_blank"}
 + Sessioni live e approfondimenti {#live-sessions-and-deep-dives}
   + [Registrazioni di eventi Experience League LIVE](/help/_ajo-main/experience-league-live-show-recordings.md)
