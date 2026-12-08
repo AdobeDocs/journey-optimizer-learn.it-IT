@@ -1,9 +1,8 @@
 ---
 source-git-commit: ab619c80bcc5df95af8e80c664c42e5c281bc648
 workflow-type: tm+mt
-source-wordcount: '446'
-ht-degree: 0%
-
+source-wordcount: '474'
+ht-degree: 4%
 ---
 # Messaggi in-app
 
@@ -24,11 +23,11 @@ Gli esempi includono:
 
 | **Vantaggi** | **Perché** | **Casi d&#39;uso di esempio** |
 |----------------------------------|------------------------------------------------------------------------|----------------------------------------------------------------------------------------|
-| Coinvolgimento elevato degli utenti | Acquisisce gli utenti mentre sono attivi nell’app, garantendo una visibilità e un’azione migliori | <ul><li>Procedure dettagliate sull’onboarding</li><li>Annunci sulle funzioni</li><li>Popup di supporto in tempo reale</li></ul> |
+| Coinvolgimento dell’utente elevato | Acquisisce gli utenti mentre sono attivi nell’app, garantendo una visibilità e un’azione migliori | <ul><li>Procedure dettagliate sull’onboarding</li><li>Annunci sulle funzioni</li><li>Popup di supporto in tempo reale</li></ul> |
 | Rilevante dal punto di vista contestuale | Consente di attivare i messaggi in base al comportamento dell’utente, rendendoli tempestivi e personalizzati | <ul><li> Vendita in upselling dopo l’utilizzo delle funzioni</li><li> Spigoli di inattività</li><li> Messaggi di errore o di successo</li></ul> |
 | Consegna in tempo reale | Consente la comunicazione immediata per gli aggiornamenti critici o sensibili al tempo | <ul><li> Interruzioni del sistema</li><li>Conferme transazioni</li><li>Errori di pagamento</li></ul> |
 | Nessuna dipendenza da canali esterni | Mantiene l’esperienza utente contenuta nel prodotto senza ricorrere a e-mail/SMS | <ul><li> Promemoria per il completamento dell’esercitazione</li><li>Avvisi di scadenza della prova</li></ul> |
-| Migliore potenziale di conversione | I messaggi inseriti nel contesto vengono convertiti meglio dei messaggi fuori piattaforma | <ul><li> Richieste di aggiornamento dopo aver raggiunto i limiti del piano</li><li>Sondaggi in-app</li></ul> |
+| Miglior potenziale di conversione | I messaggi inseriti nel contesto vengono convertiti meglio dei messaggi fuori piattaforma | <ul><li> Richieste di aggiornamento dopo aver raggiunto i limiti del piano</li><li>Sondaggi in-app</li></ul> |
 | Personalizzazione e segmentazione | Può essere personalizzato in base ai dati utente o agli eventi dell’app | <ul><li> Messaggi personalizzati per livello utente o livello attività</li><li> Avvisi specifici per ruolo </li></ul> |
 | Non intrusivo (se ben progettato) | Permette una comunicazione sottile ma efficace senza interrompere il flusso degli utenti | <ul><li> Descrizione</li><li>Slide-in con aggiornamenti</li><li>Spingi widget chat</li></ul> |
 
