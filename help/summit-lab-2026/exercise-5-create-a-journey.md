@@ -36,4 +36,4 @@ ht-degree: 0%
 
 In questo esercizio riutilizzerai la strategia di selezione in un percorso attivato dal comportamento per la consegna di offerte SMS.
 
->[!VIDEO](https://video.tv.adobe.com/v/3509233/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3509240/?captions=ita&learn=on&enablevpops)
