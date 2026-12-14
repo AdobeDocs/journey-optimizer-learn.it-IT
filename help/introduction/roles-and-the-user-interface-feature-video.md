@@ -1,6 +1,6 @@
 ---
 title: Ruoli e interfaccia utente
-description: Scopri come navigare in Adobe Journey Optimizer, comprendere i ruoli utente e trovare gli strumenti e le impostazioni per la tua area di lavoro prima di creare il tuo primo caso d’uso.
+description: Scopri come navigare in Adobe Journey Optimizer, comprendere i ruoli utente e trovare gli strumenti e le impostazioni per l’area di lavoro prima di creare il primo caso d’uso.
 feature: Get Started, Access Management
 topic: Administration
 role: Admin, Developer, User
@@ -24,13 +24,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: 71ab3fccd68cf11ccc392533220ce455e302fb66
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '74'
-ht-degree: 0%
+ht-degree: 100%
 ---
 
 # Ruoli e interfaccia utente
 
-Scopri come navigare in Adobe Journey Optimizer, comprendere i quattro ruoli utente chiave e trovare gli strumenti e le impostazioni pertinenti al tuo ruolo. Scopri in che modo organizzazioni, sandbox e autorizzazioni modellano l’area di lavoro prima di creare il primo caso d’uso.
+Scopri come navigare in Adobe Journey Optimizer, comprendere i quattro ruoli utente chiave e trovare gli strumenti e le impostazioni pertinenti al tuo ruolo. Scopri come organizzazioni, sandbox e autorizzazioni modellano l’area di lavoro prima di creare il primo caso d’uso.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3508513?captions=ita&learn=on){transcript=true}

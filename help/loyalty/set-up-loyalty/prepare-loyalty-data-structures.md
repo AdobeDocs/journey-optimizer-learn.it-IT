@@ -1,6 +1,6 @@
 ---
-title: Preparare le strutture dei dati fedeltà
-description: Scopri come creare schemi XDM e set di dati abilitati per il profilo in Adobe Experience Platform per ricevere i dati di profilo dei membri fedeltà e i dati degli eventi fedeltà.
+title: Preparare le strutture dei dati sulla fedeltà
+description: Scopri come creare schemi XDM e set di dati abilitati per il profilo in Adobe Experience Platform per ricevere i dati di profilo dei membri del programma fedeltà e i dati sugli eventi fedeltà.
 role: Admin, Developer
 level: Beginner
 doc-type: Feature Video
@@ -25,13 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: a07c147cfaeb33372c1626a2c23b54c77c28f637
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '56'
-ht-degree: 0%
+ht-degree: 100%
 ---
 
-# Preparare le strutture dei dati fedeltà
+# Preparare le strutture dei dati sulla fedeltà
 
-Scopri come impostare gli schemi XDM e i set di dati abilitati per il profilo necessari per ricevere i dati di eventi e membri fedeltà in Adobe Experience Platform.
+Scopri come configurare gli schemi XDM e i set di dati abilitati per il profilo necessari per ricevere i dati dei membri e i dati evento fedeltà in Adobe Experience Platform.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3504144/?captions=ita&learn=on)

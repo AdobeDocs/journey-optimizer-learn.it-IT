@@ -1,6 +1,6 @@
 ---
 title: Connettere e mappare i dati fedeltà
-description: Scopri come configurare una connessione sorgente API HTTP e i flussi di dati in Adobe Experience Platform, quindi mappare i campi evento e del profilo fedeltà ai set di dati.
+description: Scopri come configurare una connessione di origine API HTTP e i flussi di dati in Adobe Experience Platform, quindi mappare i campi dei profili e degli eventi fedeltà ai set di dati.
 role: Admin, Developer
 level: Beginner
 doc-type: Feature Video
@@ -25,13 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: a07c147cfaeb33372c1626a2c23b54c77c28f637
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '56'
-ht-degree: 0%
+ht-degree: 100%
 ---
 
 # Connettere e mappare i dati fedeltà
 
-Scopri come creare una connessione API HTTP e flussi di dati, quindi mappare i campi evento e profilo fedeltà in ingresso sui set di dati.
+Scopri come creare una connessione API HTTP e flussi di dati, quindi mappa i campi in entrata del profilo fedeltà e dell’evento ai set di dati.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3504135/?captions=ita&learn=on)

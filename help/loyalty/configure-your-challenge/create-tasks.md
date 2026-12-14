@@ -1,6 +1,6 @@
 ---
-title: Crea attività per la tua sfida fedeltà
-description: Scopri come creare e configurare le attività di sfida della fedeltà utilizzando attività di acquisto, spesa ed evento personalizzato, incluse regole di idoneità, esclusioni e modelli di attività riutilizzabili.
+title: Creare attività per la sfida fedeltà
+description: Scopri come creare e configurare le attività delle sfide fedeltà utilizzando attività di acquisto, spesa ed evento personalizzato, incluse regole di idoneità, esclusioni e modelli di attività riutilizzabili.
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -25,15 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: b37854eacf05b80bcb24c94fe9248cfe18c7ac02
-workflow-type: tm+mt
-source-wordcount: 60
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '60'
+ht-degree: 100%
 ---
 
+# Creare attività per la sfida fedeltà
 
-# Crea attività per la tua sfida fedeltà
-
-Scopri come creare e configurare le attività di sfida della fedeltà utilizzando attività di acquisto, spesa ed evento personalizzato, incluse regole di idoneità, esclusioni e modelli di attività riutilizzabili.
+Scopri come creare e configurare le attività delle sfide fedeltà utilizzando attività di acquisto, spesa ed evento personalizzato, incluse regole di idoneità, esclusioni e modelli di attività riutilizzabili.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3496448/?captions=ita&learn=on&enablevpops)

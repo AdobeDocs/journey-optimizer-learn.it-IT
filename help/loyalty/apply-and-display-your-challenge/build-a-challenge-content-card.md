@@ -1,6 +1,6 @@
 ---
-title: Creare una scheda di contenuti di sfida
-description: Scopri come creare una scheda di contenuti di sfida utilizzando modelli, immagini, pulsanti e configurazioni di app preconfigurati per promuovere le sfide di fedeltà e visualizzare l’avanzamento dei partecipanti nell’app.
+title: Creare una scheda contenuto per una sfida
+description: Scopri come creare una scheda contenuto della sfida utilizzando modelli predefiniti, immagini, pulsanti e configurazioni dell’app per promuovere le sfide fedeltà e visualizzare l’avanzamento dei partecipanti nell’app.
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -27,15 +27,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: b37854eacf05b80bcb24c94fe9248cfe18c7ac02
-workflow-type: tm+mt
-source-wordcount: 64
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '64'
+ht-degree: 100%
 ---
 
+# Creare una scheda contenuto per una sfida
 
-# Creare una scheda di contenuti di sfida
-
-Scopri come creare una scheda di contenuti di sfida utilizzando modelli, immagini, pulsanti e configurazioni di app preconfigurati per promuovere le sfide di fedeltà e visualizzare l’avanzamento dei partecipanti nell’app.
+Scopri come creare una scheda contenuto della sfida utilizzando modelli predefiniti, immagini, pulsanti e configurazioni dell’app per promuovere le sfide fedeltà e visualizzare l’avanzamento dei partecipanti nell’app.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3496535/?captions=ita&learn=on&enablevpops)

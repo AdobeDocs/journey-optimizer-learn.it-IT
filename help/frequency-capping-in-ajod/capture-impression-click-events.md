@@ -1,6 +1,6 @@
 ---
-title: Acquisire impression ed eventi di interazione
-description: Acquisisci gli eventi di impression e interazione e prepara i dati per il reporting in Journey Optimizer.
+title: Acquisire gli eventi di impression e di interazione
+description: Acquisisci gli eventi di impression e di interazione e prepara i dati per il reporting in Journey Optimizer.
 feature: Decisioning
 role: User
 level: Beginner
@@ -25,47 +25,47 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '472'
-ht-degree: 0%
+ht-degree: 100%
 ---
-# Acquisire impression ed eventi di interazione
+# Acquisire gli eventi di impression e di interazione
 
-Per abilitare il reporting sulle impression e sui clic delle offerte da AJO Decisioning, è necessario configurare i seguenti componenti:
+Per abilitare il reporting sulle impression e sui clic delle offerte provenienti dalla funzione Decisioni di AJO, è necessario configurare i seguenti componenti:
 >[!NOTE]
 >
-> Questi prerequisiti sono già stati completati nella sezione Crea schema e set di dati dell&#39;[esercitazione precedente](https://experienceleague.adobe.com/it/docs/journey-optimizer-learn/personalizing-offers-with-real-time-weather-data/create-schema-and-dataset)
+> Questi prerequisiti sono già stati completati nella sezione Crea schema e set di dati del [tutorial precedente](https://experienceleague.adobe.com/it/docs/journey-optimizer-learn/personalizing-offers-with-real-time-weather-data/create-schema-and-dataset)
 
 ## &#x200B;1. Set di dati in Adobe Experience Platform (AEP)
 
 - Un set di dati basato su uno schema **XDM ExperienceEvent**.
 
-Lo schema deve includere `Web Details` gruppo di campi che acquisisce l&#39;URL della pagina, il referente, ecc.
+Lo schema deve includere il gruppo di campi `Web Details` che acquisisce l’URL della pagina, il referrer, ecc.
 
 ## &#x200B;2. Configurazione dello stream di dati
 
 - È necessario creare uno **stream di dati** in Adobe Experience Platform.
-- Questo flusso di dati deve essere collegato al set di dati configurato in precedenza per garantire che tutti gli eventi Web SDK vengano correttamente acquisiti nella destinazione corretta.
+- Questo stream di dati deve essere collegato al set di dati configurato in precedenza per garantire che tutti gli eventi Web SDK vengano acquisiti in modo appropriato nella destinazione corretta.
 
-## &#x200B;3. Adobe Experience Platform Tags, proprietà
+## &#x200B;3. Proprietà tag di Adobe Experience Platform
 
 - Estensione AEP Web SDK configurata per utilizzare lo stream di dati creato nel passaggio precedente.
 - Servizio Experience Cloud ID configurato
-- Alla proprietà viene aggiunto l’elemento dati ECID
+- Un elemento dati denominato ECID viene aggiunto alla proprietà
 - Implementato sul sito in cui viene eseguito il rendering delle offerte.
 
 
-Per abilitare il reporting sulle prestazioni delle offerte, il primo passaggio consiste nell’acquisire quando le offerte vengono visualizzate (impression) e quando ne viene fatto clic (interazioni). Questi eventi forniscono le basi per misurare il coinvolgimento, calcolare i tassi di click-through e analizzare l’efficacia dell’offerta in Adobe Experience Platform.
+Per abilitare il reporting sulle performance delle offerte, il primo passaggio consiste nell’acquisire quando le offerte vengono visualizzate (impression) e quando viene fatto clic su di esse (interazioni). Questi eventi forniscono le basi per misurare il coinvolgimento, calcolare i tassi di click-through e analizzare l’efficacia dell’offerta in Adobe Experience Platform.
 
 La funzione alloy(&quot;sendEvent&quot;) viene utilizzata per registrare le interazioni dell’utente con le offerte restituite da Adobe Journey Optimizer (AJO).
 
-Il payload sendEvent acquisisce le interazioni delle offerte includendo il tipo di evento (decisioning.propositionDisplay per le impression o decisioning.propositionInteract per i clic), un ID evento univoco, una marca temporale e un’identità utente (identityMap). Include inoltre l’elenco delle offerte (proposte) visualizzate o su cui è stato fatto clic, insieme ai token di tracciamento per garantire un’attribuzione accurata. Questa struttura consente di generare rapporti e ottimizzare le prestazioni dell’offerta personalizzata in Adobe Journey Optimizer.
+Il payload sendEvent acquisisce le interazioni con l’offerta includendo il tipo di evento (decisioning.propositionDisplay per le impression o decisioning.propositionInteract per i clic), un ID evento univoco, la marca temporale e l’identità utente (identityMap). Include inoltre l’elenco delle offerte (proposte) visualizzate o su cui è stato fatto clic, insieme ai token di tracciamento per garantire un’attribuzione accurata. Questa struttura consente il reporting e l’ottimizzazione delle prestazioni delle offerte personalizzate in Adobe Journey Optimizer.
 
 Vengono acquisiti due tipi di eventi di interazione:
 
 ## Evento di impression
 
-Un’impression si verifica quando viene eseguito il rendering di un’offerta sulla pagina e questa diventa visibile all’utente. L’evento viene tracciato utilizzando il tipo di evento decisioning.propositionDisplay.
+Un’impression si verifica quando viene eseguito il rendering di un’offerta sulla pagina e diventa visibile all’utente. L’evento viene tracciato utilizzando il tipo di evento decisioning.propositionDisplay.
 
 
 ```javascript
@@ -100,9 +100,9 @@ Un’impression si verifica quando viene eseguito il rendering di un’offerta s
         }
 ```
 
-## Interazione offerta
+## Interazione con l’offerta
 
-Quando un utente fa clic su un call-to-action (CTA) all’interno dell’offerta di cui è stato eseguito il rendering, viene registrata un’interazione. L’evento viene tracciato utilizzando il tipo di evento decisioning.propositionInteract.
+Un’interazione viene registrata quando un utente fa clic su un invito all’azione (CTA) all’interno dell’offerta di cui è stato eseguito il rendering. L’evento viene tracciato utilizzando il tipo di evento decisioning.propositionInteract.
 
 ```javascript
 alloy("sendEvent", {
@@ -133,6 +133,6 @@ alloy("sendEvent", {
               })
 ```
 
-L’inclusione di proposte negli eventi di clic e impression è essenziale per ottenere rapporti accurati sulle offerte in Adobe Journey Optimizer. Queste proposte rappresentano le offerte esatte che sono state presentate all’utente, consentendo ad Adobe di attribuire le interazioni dell’utente (ad esempio, impression o clic) alle specifiche decisioni prese dal sistema.
+L’inclusione di proposte negli eventi di clic e impression è essenziale per un reporting accurato sulle offerte in Adobe Journey Optimizer. Queste proposte rappresentano le offerte esatte che sono state presentate all’utente, consentendo ad Adobe di attribuire le interazioni dell’utente (ad esempio, impression o clic) alle specifiche decisioni prese dal sistema.
 
-Ogni offerta all’interno di una proposta include un token di tracciamento, che è un identificatore univoco generato da Adobe. Questo token deve essere trasmesso esattamente come ricevuto, senza modifiche, nell’evento di clic o impression corrispondente. La corrispondenza dei token di tracciamento garantisce che Adobe possa associare con precisione l’azione dell’utente alla decisione di offerta corretta, abilitando il reporting a valle e l’ottimizzazione basata sull’intelligenza artificiale.
+Ogni offerta all’interno di una proposta include un token di tracciamento, che è un identificatore univoco generato da Adobe. Questo token deve essere trasmesso esattamente come ricevuto, senza modifiche, nell’evento di clic o impression corrispondente. La corrispondenza dei token di tracciamento garantisce che Adobe possa associare con precisione l’azione dell’utente alla decisione di offerta corretta, consentendo il reporting a valle e l’ottimizzazione basata sull’IA.

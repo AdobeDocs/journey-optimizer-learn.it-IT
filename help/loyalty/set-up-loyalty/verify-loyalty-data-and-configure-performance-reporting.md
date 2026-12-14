@@ -1,6 +1,6 @@
 ---
-title: Verifica i dati sulla fedeltà e configura la generazione di rapporti sulle prestazioni
-description: Scopri come testare l’acquisizione dei dati di eventi e profili fedeltà, verificare i set di dati e i profili cliente unificati e configurare le impostazioni delle prestazioni fedeltà.
+title: Verificare i dati sulla fedeltà e configurare il reporting sulle prestazioni
+description: Scopri come testare l’acquisizione dei profili fedeltà e dei dati evento, verificare i set di dati e i profili cliente unificati e configurare le impostazioni delle Prestazioni fedeltà.
 role: Admin, Developer
 level: Beginner
 doc-type: Feature Video
@@ -25,13 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: c6d18e0a5cc1f80affb52852be6d7fcc6c832fe1
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '72'
-ht-degree: 0%
+ht-degree: 100%
 ---
 
-# Verifica i dati sulla fedeltà e configura la generazione di rapporti sulle prestazioni
+# Verificare i dati sulla fedeltà e configurare il reporting sulle prestazioni
 
-Scopri come inviare dati di esempio di profilo fedeltà ed evento a Adobe Experience Platform, verificare che vengano visualizzati nei set di dati e nel profilo cliente unificato, quindi selezionare i set di dati e assegnare la priorità a un KPI nelle impostazioni Prestazioni fedeltà.
+Scopri come inviare dati di esempio del profilo fedeltà e dati evento ad Adobe Experience Platform, verificare che compaiano nei set di dati e nel profilo cliente unificato, quindi selezionare i set di dati e assegnare la priorità a un KPI nelle impostazioni Prestazioni fedeltà.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3504126/?captions=ita&learn=on)

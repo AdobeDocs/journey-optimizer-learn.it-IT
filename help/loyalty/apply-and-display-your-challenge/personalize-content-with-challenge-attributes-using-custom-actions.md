@@ -1,6 +1,6 @@
 ---
 title: Personalizzare il contenuto con gli attributi della sfida utilizzando azioni personalizzate
-description: Scopri come recuperare i dati della sfida con un’azione personalizzata e utilizzarla per personalizzare dinamicamente le schede di contenuto e le esperienze basate su codice in base all’avanzamento della sfida e ai premi di ogni membro.
+description: Scopri come recuperare i dati delle sfide con un’azione personalizzata e utilizzarli per personalizzare dinamicamente le schede di contenuto e le esperienze basate su codice, in base all’avanzamento della sfida e ai premi di ciascun membro.
 role: User
 level: Experienced
 doc-type: Feature Video
@@ -32,15 +32,13 @@ topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
 source-git-commit: b812dd2c5228314771c572a184ae396aa400d524
-workflow-type: tm+mt
-source-wordcount: 76
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '76'
+ht-degree: 100%
 ---
-
 
 # Personalizzare il contenuto con gli attributi della sfida utilizzando azioni personalizzate
 
-Scopri come recuperare i dati della sfida con un’azione personalizzata e utilizzarla per personalizzare dinamicamente le schede di contenuto e le esperienze basate su codice in base all’avanzamento della sfida e ai premi di ogni membro.
+Scopri come recuperare i dati delle sfide con un’azione personalizzata e utilizzarli per personalizzare dinamicamente le schede di contenuto e le esperienze basate su codice, in base all’avanzamento della sfida e ai premi di ciascun membro.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3503390/?captions=ita&learn=on&enablevpops)

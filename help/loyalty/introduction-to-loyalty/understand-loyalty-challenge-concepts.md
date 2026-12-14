@@ -1,6 +1,6 @@
 ---
-title: Comprendere i concetti della sfida di fedeltà
-description: Comprendi i concetti e il vocabolario di base di Journey Optimizer Loyalty. Impari cosa rende una sfida di fedeltà - sfide, compiti e premi - e come i pezzi si adattano, in modo da avere il modello mentale necessario prima di costruirne uno nel modulo successivo.
+title: Comprendere i concetti della sfida fedeltà
+description: Informazioni sui concetti fondamentali e il vocabolario alla base di Journey Optimizer Loyalty. Imparerai da cosa è composta una sfida fedeltà (sfide, attività e premi) e come gli elementi si combinano tra loro, così da avere il modello mentale necessario prima di costruirne una nel modulo successivo.
 role: Admin, User
 level: Beginner
 doc-type: Slideshow
@@ -20,14 +20,14 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '90'
-ht-degree: 0%
+ht-degree: 100%
 ---
 
-# Comprendere i concetti della sfida di fedeltà
+# Comprendere i concetti della sfida fedeltà
 
-Comprendi i concetti e il vocabolario di base di Journey Optimizer Loyalty. Impari cosa crea una sfida di fedeltà e come i pezzi si adattano, in modo da avere il modello mentale di cui hai bisogno prima di costruirne uno nel modulo successivo.
+Informazioni sui concetti fondamentali e il vocabolario alla base di Journey Optimizer Loyalty. Imparerai da cosa è composta una sfida fedeltà e come gli elementi si combinano tra loro, così da avere il modello mentale necessario prima di costruirne una nel modulo successivo.
 
 >[!SLIDE](understand-loyalty-challenge-concepts)
 

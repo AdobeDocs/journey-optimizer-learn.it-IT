@@ -1,6 +1,6 @@
 ---
-title: Scopri la fedeltà di Journey Optimizer
-description: Scopri come utilizzare Adobe Journey Optimizer Loyalty per trasformare i dati sulla fedeltà in esperienze personalizzate con informazioni basate sull’intelligenza artificiale, gamification adattivo e profili cliente unificati che guidano i risultati di coinvolgimento e fedeltà.
+title: Scopri Adobe Journey Optimizer Loyalty
+description: Scopri come utilizzare Adobe Journey Optimizer Loyalty per trasformare i dati fedeltà in esperienze personalizzate con insight basati sull’IA, gamification adattiva e profili cliente unificati che stimolano il coinvolgimento e i risultati sulla fedeltà.
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -25,15 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: b37854eacf05b80bcb24c94fe9248cfe18c7ac02
-workflow-type: tm+mt
-source-wordcount: 70
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '70'
+ht-degree: 100%
 ---
 
+# Scopri Adobe Journey Optimizer Loyalty
 
-# Scopri la fedeltà di Journey Optimizer
-
-Scopri come utilizzare Adobe Journey Optimizer Loyalty per trasformare i dati sulla fedeltà in esperienze personalizzate con informazioni basate sull’intelligenza artificiale, gamification adattivo e profili cliente unificati che guidano i risultati di coinvolgimento e fedeltà.
+Scopri come utilizzare Adobe Journey Optimizer Loyalty per trasformare i dati fedeltà in esperienze personalizzate con insight basati sull’IA, gamification adattiva e profili cliente unificati che stimolano il coinvolgimento e i risultati sulla fedeltà.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3496457/?captions=ita&learn=on&enablevpops)
