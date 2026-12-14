@@ -1,6 +1,6 @@
 ---
-title: Configurare i messaggi del ciclo di vita in base alle esigenze
-description: Scopri come configurare la messaggistica multicanale per ogni fase di una sfida di fidelizzazione.
+title: Configurare la messaggistica del ciclo di vita per la sfida
+description: Scopri come configurare la messaggistica multicanale per ogni fase di una sfida fedeltà.
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -25,15 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: b37854eacf05b80bcb24c94fe9248cfe18c7ac02
-workflow-type: tm+mt
-source-wordcount: 52
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '52'
+ht-degree: 100%
 ---
 
+# Configurare la messaggistica del ciclo di vita per la sfida
 
-# Configurare i messaggi del ciclo di vita in base alle esigenze
+Scopri come configurare la messaggistica multicanale per ogni fase di una sfida fedeltà, dagli inviti e i messaggi di coinvolgimento fino alle notifiche di completamento e dei premi.
 
-Scopri come configurare la messaggistica multicanale per ogni fase di una sfida di fidelizzazione, dagli inviti e i messaggi di coinvolgimento alle notifiche di completamento e ricompensa.
-
->[!VIDEO](https://video.tv.adobe.com/v/3497461/?captions=ita&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3497455/?learn=on&enablevpops)

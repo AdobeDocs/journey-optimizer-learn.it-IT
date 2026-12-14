@@ -1,6 +1,6 @@
 ---
-title: Impostare un provider di premi fedeltà
-description: Scopri come impostare un provider di premi.
+title: Configurare un provider di premi fedeltà
+description: Scopri come configurare un provider di premi.
 level: Beginner
 doc-type: Feature Video
 duration: 198
@@ -26,15 +26,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: b37854eacf05b80bcb24c94fe9248cfe18c7ac02
-workflow-type: tm+mt
-source-wordcount: 48
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '48'
+ht-degree: 100%
 ---
 
+# Configurare un provider di premi fedeltà
 
-# Impostare un provider di premi fedeltà
+Scopri come impostare un provider di premi, creare definizioni di premi e configurare i payload dei premi in modo che Adobe Journey Optimizer possa emettere premi fedeltà tramite il sistema di premi esterno.
 
-Scopri come impostare un provider di premi, creare definizioni di premi e configurare payload di premi in modo che Adobe Journey Optimizer possa emettere premi fedeltà attraverso il sistema di premi esterno.
-
->[!VIDEO](https://video.tv.adobe.com/v/3497415/?captions=ita&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3497346/?learn=on&enablevpops)

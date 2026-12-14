@@ -1,6 +1,6 @@
 ---
-title: Misurare le prestazioni di verifica con i rapporti sulle verifiche
-description: Utilizza i rapporti sulle sfide e le dashboard per misurare la partecipazione, i tassi di completamento e i ricavi per il tuo programma fedeltà.
+title: Misurare le prestazioni delle sfide con i rapporti sulle sfide
+description: Utilizza i rapporti e le dashboard sulle sfide per misurare la partecipazione, i tassi di completamento e le entrate del programma fedeltà.
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -25,15 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: 6494b51da77e23e184d33e235fd612700b2a801d
-workflow-type: tm+mt
-source-wordcount: 44
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '44'
+ht-degree: 100%
 ---
 
+# Misurare le prestazioni delle sfide con i rapporti sulle sfide
 
-# Misurare le prestazioni di verifica con i rapporti sulle verifiche
+Utilizza i rapporti e le dashboard sulle sfide per misurare la partecipazione, i tassi di completamento e le entrate del programma fedeltà.
 
-Utilizza i rapporti sulle sfide e le dashboard per misurare la partecipazione, i tassi di completamento e i ricavi per il tuo programma fedeltà.
-
->[!VIDEO](https://video.tv.adobe.com/v/3497565/?captions=ita&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3497534/?learn=on&enablevpops)

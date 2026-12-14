@@ -1,6 +1,6 @@
 ---
-title: Configurare le origini dati per i rapporti
-description: Questo passaggio comporta la configurazione delle origini dati necessarie in Adobe Experience Platform per abilitare il reporting sulle impression dell’offerta e sulle interazioni dei clic. Il set di dati utilizzato per acquisire questi eventi deve essere basato su uno schema che include il gruppo di campi Dettagli web per supportare le funzionalità di reporting.
+title: Configurazione delle origini dati per il reporting
+description: Questo passaggio prevede la configurazione delle origini dati necessarie in Adobe Experience Platform per abilitare il reporting sulle impression delle offerte e sulle interazioni con i clic. Il set di dati utilizzato per acquisire questi eventi deve basarsi su uno schema che include il gruppo di campi Dettagli web per supportare le funzionalità di reporting.
 feature: Decisioning
 role: User
 level: Beginner
@@ -25,15 +25,15 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '94'
-ht-degree: 0%
+ht-degree: 100%
 ---
-# Configurare le origini dati per i rapporti
+# Configurazione delle origini dati per il reporting
 
-Per iniziare la configurazione del reporting per Adobe Journey Optimizer Offer Decisioning
+Per iniziare la configurazione della reportistica per Adobe Journey Optimizer Offer Decisioning
 
-- Accedi a _&#x200B;**Journey Optimizer**&#x200B;_
+- Accedi a _**Journey Optimizer**_
 
-- Passa a _&#x200B;**Amministrazione ->Configurazioni ->Reporting ->Gestisci ->Aggiungi set di dati**&#x200B;_
-- Seleziona il _&#x200B;**set di dati-schema-meteo**&#x200B;_, in cui sono memorizzati gli eventi di impression e clic dell&#39;offerta generati nell&#39;esercitazione precedente.
+- Passa a _**Amministrazione ->Configurazioni ->Reporting ->Gestisci ->Aggiungi set di dati**_
+- Seleziona il _**Weather-schema-dataset**_, che memorizza gli eventi di impression e clic dell’offerta generati nel tutorial precedente.

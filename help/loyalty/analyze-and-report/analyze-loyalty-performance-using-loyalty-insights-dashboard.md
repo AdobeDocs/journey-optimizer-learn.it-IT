@@ -1,6 +1,6 @@
 ---
-title: Analizzare le prestazioni di fidelizzazione con la dashboard Approfondimenti
-description: Esplora la dashboard Approfondimenti fedeltà, in cui gli insight generati dall’intelligenza artificiale rilevano modifiche significative e assegnano la priorità ai risultati per KPI.
+title: Analizzare le prestazioni del programma fedeltà con la dashboard degli insight
+description: Esplora la dashboard Insight fedeltà, in cui gli insight generati dall’IA evidenziano cambiamenti significativi e assegnano la priorità ai risultati in base ai KPI.
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -17,13 +17,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '48'
-ht-degree: 0%
+ht-degree: 100%
 ---
 
-# Analizzare le prestazioni di fidelizzazione con la dashboard Approfondimenti
+# Analizzare le prestazioni del programma fedeltà con la dashboard degli insight
 
-Esplora la dashboard Approfondimenti fedeltà, in cui gli insight generati dall’intelligenza artificiale rilevano modifiche significative e assegnano la priorità ai risultati per KPI.
+Esplora la dashboard Insight fedeltà, in cui gli insight generati dall’IA evidenziano cambiamenti significativi e assegnano la priorità ai risultati in base ai KPI.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3502413/?learn=on&enablevpops)

@@ -1,6 +1,6 @@
 ---
-title: Implementare il limite di frequenza per le offerte Adobe Journey Optimizer (AJO) distribuite tramite AJO Decisioning
-description: Questa esercitazione estende un’implementazione esistente di Adobe Journey Optimizer (AJO) abilitando il limite di frequenza per le offerte servite tramite AJO Decisioning. Illustra come acquisire gli eventi di impression e interazione utilizzati nella quota limite.
+title: Implementare la quota limite sulle offerte Adobe Journey Optimizer (AJO) consegnate tramite la funzione Decisioni di AJO
+description: Questo tutorial amplia un’implementazione esistente di Adobe Journey Optimizer (AJO) abilitando la quota limite per le offerte erogate tramite la funzione Decisioni di AJO. Illustra come acquisire gli eventi di impression e interazione utilizzati nella quota limite.
 feature: Decisioning
 role: User
 level: Beginner
@@ -24,23 +24,23 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '214'
-ht-degree: 7%
+ht-degree: 100%
 ---
-# Implementare il limite di frequenza per le offerte Adobe Journey Optimizer (AJO) distribuite tramite AJO Decisioning
+# Implementare la quota limite sulle offerte Adobe Journey Optimizer (AJO) consegnate tramite la funzione Decisioni di AJO
 
-Questa esercitazione illustra come applicare il limite di frequenza alle offerte in Adobe Journey Optimizer per controllare la frequenza con cui gli utenti visualizzano la stessa offerta nel tempo.
+Questo tutorial dimostra come applicare la quota limite alle offerte in Adobe Journey Optimizer per controllare la frequenza con cui gli utenti visualizzano la stessa offerta nel tempo.
 
 Questo tutorial presuppone che tu abbia già configurato una campagna AJO seguendo il [tutorial sulla personalizzazione delle offerte in base alle condizioni meteo](https://experienceleague.adobe.com/it/docs/journey-optimizer-learn/personalizing-offers-with-real-time-weather-data/introduction)
 
-Acquisendo gli eventi decisioning.propositionDisplay e decisioning.propositionInteract tramite Adobe Web SDK e mappandoli sugli schemi XDM in Adobe Experience Platform (AEP), Adobe Journey Optimizer può tracciare con precisione le impression e le interazioni delle offerte, consentendo di limitare la frequenza con cui un’offerta viene mostrata a un utente.
+Acquisendo gli eventi decisioning.propositionDisplay e decisioning.propositionInteract tramite Adobe Web SDK e mappandoli su schemi XDM in Adobe Experience Platform (AEP), Adobe Journey Optimizer può tenere traccia delle impression e delle interazioni delle offerte con precisione, abilitando la quota limite per limitare quante volte un’offerta viene mostrata a un utente.
 
-## Prerequisiti per questa esercitazione
+## Prerequisiti per questo tutorial
 
-Prima di procedere, accertati di disporre di una campagna Adobe Journey Optimizer valida utilizzando Decisioning che serve attivamente le offerte a una superficie web.
+Prima di procedere, assicurati di avere una campagna Adobe Journey Optimizer valida che utilizza la funzione Decisioni e distribuisce attivamente offerte a una superficie web.
 
-Questa esercitazione presuppone che la consegna delle offerte funzioni già e si concentra esclusivamente sulla configurazione e sulla convalida del comportamento di quota limite.
+Questo tutorial presuppone che la consegna delle offerte funzioni già e si concentra esclusivamente sulla configurazione e sulla convalida del comportamento della quota limite.
 
 
 

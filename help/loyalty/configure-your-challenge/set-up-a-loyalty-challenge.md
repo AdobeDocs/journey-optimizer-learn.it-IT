@@ -1,6 +1,6 @@
 ---
-title: Configurare una sfida di fidelizzazione
-description: Scopri come impostare una sfida di fidelizzazione selezionando il tipo di sfida corretto, configurando tipi di pubblico e pianificazioni, definendo regole di partecipazione e controllando come l’avanzamento viene tracciato e premiato.
+title: Configurare una sfida fedeltà
+description: Scopri come configurare una sfida fedeltà selezionando il tipo di sfida corretto, configurando tipi di pubblico e pianificazioni, definendo le regole di partecipazione e controllando come vengono monitorati e premiati i progressi.
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -25,15 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: b37854eacf05b80bcb24c94fe9248cfe18c7ac02
-workflow-type: tm+mt
-source-wordcount: 68
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '68'
+ht-degree: 100%
 ---
 
+# Configurare una sfida fedeltà
 
-# Configurare una sfida di fidelizzazione
+Scopri come configurare una sfida fedeltà selezionando il tipo di sfida corretto, configurando tipi di pubblico e pianificazioni, definendo le regole di partecipazione e controllando come vengono monitorati e premiati i progressi.
 
-Scopri come impostare una sfida di fidelizzazione selezionando il tipo di sfida corretto, configurando tipi di pubblico e pianificazioni, definendo regole di partecipazione e controllando come l’avanzamento viene tracciato e premiato.
-
->[!VIDEO](https://video.tv.adobe.com/v/3496477/?captions=ita&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3496471/?learn=on&enablevpops)

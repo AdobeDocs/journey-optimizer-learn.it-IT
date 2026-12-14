@@ -1,6 +1,6 @@
 ---
 title: Visualizzare il contenuto della sfida utilizzando il canale di esperienza basato su codice
-description: Scopri come utilizzare le esperienze basate su codice per promuovere le sfide di fedeltà, visualizzare l’avanzamento delle sfide e distribuire contenuti personalizzati all’interno dell’app utilizzando HTML o JSON.
+description: Scopri come utilizzare le esperienze basate su codice per promuovere le sfide fedeltà, visualizzare l’avanzamento delle sfide e consegnare contenuti personalizzati all’interno dell’app utilizzando HTML o JSON.
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -25,15 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: b37854eacf05b80bcb24c94fe9248cfe18c7ac02
-workflow-type: tm+mt
-source-wordcount: 68
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '68'
+ht-degree: 100%
 ---
-
 
 # Visualizzare il contenuto della sfida utilizzando il canale di esperienza basato su codice
 
-Scopri come utilizzare le esperienze basate su codice per promuovere le sfide di fedeltà, visualizzare l’avanzamento delle sfide e distribuire contenuti personalizzati all’interno dell’app utilizzando HTML o JSON.
+Scopri come utilizzare le esperienze basate su codice per promuovere le sfide fedeltà, visualizzare l’avanzamento delle sfide e consegnare contenuti personalizzati all’interno dell’app utilizzando HTML o JSON.
 
->[!VIDEO](https://video.tv.adobe.com/v/3497471/?captions=ita&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3497465/?learn=on&enablevpops)

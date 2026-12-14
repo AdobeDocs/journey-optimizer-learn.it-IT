@@ -23,7 +23,7 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: 1301548766a0228572e8ccb24c4316fc8c94959b
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '38'
 ht-degree: 100%
 ---
@@ -31,4 +31,4 @@ ht-degree: 100%
 
 Scopri i diversi stati di un percorso e l’impatto della sua pubblicazione.
 
->[!VIDEO](https://video.tv.adobe.com/v/3427935?captions=ita&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3424998?quality=12&learn=on){transcript=true}

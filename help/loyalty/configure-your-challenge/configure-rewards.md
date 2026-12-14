@@ -1,6 +1,6 @@
 ---
 title: Configurare i premi
-description: Scopri come configurare i premi per le sfide selezionando i tipi di premio, definendo i metodi di consegna e premiando i partecipanti in base alle tappe principali o al completamento della sfida.
+description: Scopri come configurare i premi delle sfide selezionando i tipi di premio, definendo le modalità di consegna e premiando i partecipanti al raggiungimento delle milestone chiave o al completamento della sfida.
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -25,15 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: b37854eacf05b80bcb24c94fe9248cfe18c7ac02
-workflow-type: tm+mt
-source-wordcount: 50
-ht-degree: 8%
-
+workflow-type: ht
+source-wordcount: '50'
+ht-degree: 100%
 ---
-
 
 # Configurare i premi
 
-Scopri come configurare i premi per le sfide selezionando i tipi di premio, definendo i metodi di consegna e premiando i partecipanti in base alle tappe principali o al completamento della sfida.
+Scopri come configurare i premi delle sfide selezionando i tipi di premio, definendo le modalità di consegna e premiando i partecipanti al raggiungimento delle milestone chiave o al completamento della sfida.
 
->[!VIDEO](https://video.tv.adobe.com/v/3496487/?captions=ita&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3496481/?learn=on&enablevpops)

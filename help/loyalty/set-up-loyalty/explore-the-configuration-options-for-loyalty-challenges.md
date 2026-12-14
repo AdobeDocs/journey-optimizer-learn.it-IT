@@ -1,6 +1,6 @@
 ---
-title: Esplora le opzioni di configurazione per le sfide di fidelizzazione
-description: Esplora le opzioni di configurazione che supportano le sfide relative alla fedeltà, tra cui impostazioni globali, reporting, premi, mappatura degli eventi, inventario dei prodotti ed esclusioni. Per istruzioni dettagliate sulla configurazione, guarda i video dedicati sui fornitori di premi e sulla mappatura degli eventi.
+title: Esplorare le opzioni di configurazione per le sfide fedeltà
+description: Esplora le opzioni di configurazione che supportano le sfide fedeltà, tra cui impostazioni globali, reporting, premi, mappatura degli eventi, inventario dei prodotti ed esclusioni. Per istruzioni dettagliate sulla configurazione, guarda i video dedicati ai provider di premi e alla mappatura degli eventi.
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -23,13 +23,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: 07cd7b44db7e534b5b7b3cf7b96fe7ce584047c3
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '80'
-ht-degree: 0%
+ht-degree: 100%
 ---
 
-# Esplora le opzioni di configurazione per le sfide di fidelizzazione
+# Esplorare le opzioni di configurazione per le sfide fedeltà
 
-Esplora le opzioni di configurazione che supportano le sfide relative alla fedeltà, tra cui impostazioni globali, reporting, premi, mappatura degli eventi, inventario dei prodotti ed esclusioni. Per istruzioni dettagliate sulla configurazione, guarda i video dedicati sui fornitori di premi e sulla mappatura degli eventi.
+Esplora le opzioni di configurazione che supportano le sfide fedeltà, tra cui impostazioni globali, reporting, premi, mappatura degli eventi, inventario dei prodotti ed esclusioni. Per istruzioni dettagliate sulla configurazione, guarda i video dedicati ai provider di premi e alla mappatura degli eventi.
 
->[!VIDEO](https://video.tv.adobe.com/v/3504420/?captions=ita&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3504405/?learn=on&enablevpops)

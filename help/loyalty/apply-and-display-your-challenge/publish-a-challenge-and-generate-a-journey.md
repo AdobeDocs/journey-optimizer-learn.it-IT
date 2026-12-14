@@ -28,15 +28,13 @@ topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
 source-git-commit: b37854eacf05b80bcb24c94fe9248cfe18c7ac02
-workflow-type: tm+mt
-source-wordcount: 84
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '84'
+ht-degree: 100%
 ---
-
 
 # Pubblicare una sfida e generare un percorso
 
 Scopri come pubblicare una sfida e generare automaticamente un percorso. Scopri come le comunicazioni di sfida si traducono in orchestrazione del percorso, rivedi la struttura del percorso generata e personalizzala con condizioni aggiuntive, decisioni o logica di ottimizzazione.
 
->[!VIDEO](https://video.tv.adobe.com/v/3498583/?captions=ita&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3498577/?learn=on&enablevpops)

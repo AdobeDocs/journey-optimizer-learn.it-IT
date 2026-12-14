@@ -1,6 +1,6 @@
 ---
-title: Creare una sfida di fedeltà e approfondimenti di superficie con CX Enterprise Coworker
-description: Scopri come utilizzare CX Enterprise Coworker per creare e lanciare sfide di fidelizzazione in Adobe Journey Optimizer.
+title: Creare una sfida fedeltà e evidenziare gli insight con CX Enterprise Coworker
+description: Scopri come utilizzare CX Enterprise Coworker per creare e lanciare sfide fedeltà in Adobe Journey Optimizer.
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -30,13 +30,13 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
 source-git-commit: 6b3d2ad0ea5d8f185d6c8482e2f4f92f4bb75ded
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '72'
-ht-degree: 0%
+ht-degree: 100%
 ---
 
-# Creare una sfida di fedeltà e approfondimenti di superficie con CX Enterprise Coworker
+# Creare una sfida fedeltà e evidenziare gli insight con CX Enterprise Coworker
 
-Utilizza le istruzioni in linguaggio semplice per creare, configurare e avviare sfide di fidelizzazione con CX Enterprise Coworker. In questo video, scopri come impostare tipi di pubblico, premi e pianificazioni, automatizzare la configurazione del percorso e rivedere le informazioni sulla sfida.
+Usa prompt in linguaggio semplice per creare, configurare e lanciare sfide fedeltà con CX Enterprise Coworker. In questo video, scopri come impostare tipi di pubblico, premi e pianificazioni, automatizzare la configurazione del percorso e rivedere gli insight sulle sfide.
 
->[!VIDEO](https://video.tv.adobe.com/v/3496544/?captions=ita&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3496528/?learn=on&enablevpops)
