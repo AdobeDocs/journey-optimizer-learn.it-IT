@@ -41,4 +41,4 @@ ht-degree: 100%
 
 Scopri come recuperare i dati delle sfide con un’azione personalizzata e utilizzarli per personalizzare dinamicamente le schede di contenuto e le esperienze basate su codice, in base all’avanzamento della sfida e ai premi di ciascun membro.
 
->[!VIDEO](https://video.tv.adobe.com/v/3503375/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3503390/?captions=ita&learn=on&enablevpops)

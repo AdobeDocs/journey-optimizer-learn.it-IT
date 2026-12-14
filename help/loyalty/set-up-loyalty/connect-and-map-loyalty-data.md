@@ -34,4 +34,4 @@ ht-degree: 100%
 
 Scopri come creare una connessione API HTTP e flussi di dati, quindi mappa i campi in entrata del profilo fedeltà e dell’evento ai set di dati.
 
->[!VIDEO](https://video.tv.adobe.com/v/3504118/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3504135/?captions=ita&learn=on)

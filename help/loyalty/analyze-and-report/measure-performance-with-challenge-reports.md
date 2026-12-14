@@ -34,4 +34,4 @@ ht-degree: 100%
 
 Utilizza i rapporti e le dashboard sulle sfide per misurare la partecipazione, i tassi di completamento e le entrate del programma fedeltà.
 
->[!VIDEO](https://video.tv.adobe.com/v/3497534/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3497565/?captions=ita&learn=on&enablevpops)

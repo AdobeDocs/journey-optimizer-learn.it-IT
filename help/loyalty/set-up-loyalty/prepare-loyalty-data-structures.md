@@ -34,4 +34,4 @@ ht-degree: 100%
 
 Scopri come configurare gli schemi XDM e i set di dati abilitati per il profilo necessari per ricevere i dati dei membri e i dati evento fedeltà in Adobe Experience Platform.
 
->[!VIDEO](https://video.tv.adobe.com/v/3504120/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3504144/?captions=ita&learn=on)

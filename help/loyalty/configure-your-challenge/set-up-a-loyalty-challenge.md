@@ -34,4 +34,4 @@ ht-degree: 100%
 
 Scopri come configurare una sfida fedeltà selezionando il tipo di sfida corretto, configurando tipi di pubblico e pianificazioni, definendo le regole di partecipazione e controllando come vengono monitorati e premiati i progressi.
 
->[!VIDEO](https://video.tv.adobe.com/v/3496471/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3496477/?captions=ita&learn=on&enablevpops)

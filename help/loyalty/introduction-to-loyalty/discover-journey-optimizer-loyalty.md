@@ -34,4 +34,4 @@ ht-degree: 100%
 
 Scopri come utilizzare Adobe Journey Optimizer Loyalty per trasformare i dati fedeltà in esperienze personalizzate con insight basati sull’IA, gamification adattiva e profili cliente unificati che stimolano il coinvolgimento e i risultati sulla fedeltà.
 
->[!VIDEO](https://video.tv.adobe.com/v/3496441/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3496457/?captions=ita&learn=on&enablevpops)

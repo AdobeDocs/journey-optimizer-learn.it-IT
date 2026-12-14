@@ -36,4 +36,4 @@ ht-degree: 100%
 
 Scopri come creare una scheda contenuto della sfida utilizzando modelli predefiniti, immagini, pulsanti e configurazioni dell’app per promuovere le sfide fedeltà e visualizzare l’avanzamento dei partecipanti nell’app.
 
->[!VIDEO](https://video.tv.adobe.com/v/3496529/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3496535/?captions=ita&learn=on&enablevpops)

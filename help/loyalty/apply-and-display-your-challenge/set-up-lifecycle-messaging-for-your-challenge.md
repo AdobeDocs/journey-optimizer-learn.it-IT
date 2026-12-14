@@ -34,4 +34,4 @@ ht-degree: 100%
 
 Scopri come configurare la messaggistica multicanale per ogni fase di una sfida fedeltà, dagli inviti e i messaggi di coinvolgimento fino alle notifiche di completamento e dei premi.
 
->[!VIDEO](https://video.tv.adobe.com/v/3497455/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3497461/?captions=ita&learn=on&enablevpops)

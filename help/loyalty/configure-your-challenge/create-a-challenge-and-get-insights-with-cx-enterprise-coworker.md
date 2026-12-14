@@ -39,4 +39,4 @@ ht-degree: 100%
 
 Usa prompt in linguaggio semplice per creare, configurare e lanciare sfide fedeltà con CX Enterprise Coworker. In questo video, scopri come impostare tipi di pubblico, premi e pianificazioni, automatizzare la configurazione del percorso e rivedere gli insight sulle sfide.
 
->[!VIDEO](https://video.tv.adobe.com/v/3496528/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3496544/?captions=ita&learn=on&enablevpops)

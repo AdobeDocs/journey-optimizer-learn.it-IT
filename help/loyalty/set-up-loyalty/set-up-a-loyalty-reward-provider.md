@@ -35,4 +35,4 @@ ht-degree: 100%
 
 Scopri come impostare un provider di premi, creare definizioni di premi e configurare i payload dei premi in modo che Adobe Journey Optimizer possa emettere premi fedeltà tramite il sistema di premi esterno.
 
->[!VIDEO](https://video.tv.adobe.com/v/3497346/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3497415/?captions=ita&learn=on&enablevpops)

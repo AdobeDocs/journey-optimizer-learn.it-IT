@@ -34,4 +34,4 @@ ht-degree: 100%
 
 Scopri come configurare i premi delle sfide selezionando i tipi di premio, definendo le modalità di consegna e premiando i partecipanti al raggiungimento delle milestone chiave o al completamento della sfida.
 
->[!VIDEO](https://video.tv.adobe.com/v/3496481/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3496487/?captions=ita&learn=on&enablevpops)
